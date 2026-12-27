@@ -4,5 +4,6 @@
 
 | Languages | Status | Link |
 | -------- | ------- | -------- |
-| GO | ✅ | [Repository](https://github.com/phang-willy/exercism-go) |
-| JavaScript | 🚧 | [Repository](https://github.com/phang-willy/exercism/tree/dev/javascript) |
+| GO | ✅ | [Repository](https://github.com/phang-willy/exercism/tree/dev/solutions/go) |
+| JavaScript | 🚧 | [Repository](https://github.com/phang-willy/exercism/tree/dev/solutions/javascript) |
+| Java | 🚧 | [Repository](https://github.com/phang-willy/exercism/tree/dev/solutions/java) |
